@@ -1,0 +1,205 @@
+{
+  "curriculum": "Kenya CBC — Grade 10 sample (KICD)",
+  "generated": "2026-12-04",
+  "verification": "Each video was checked against YouTube oEmbed and both the youtube.com/embed and youtube-nocookie.com/embed endpoints on 2026-12-04. All returned HTTP 200. This confirms the video exists and embedding is permitted, not that the content matches the learning objective.",
+  "topics": [
+    {
+      "id": "math-quadratics",
+      "subject": "Core Mathematics",
+      "strand": "Numbers and Algebra",
+      "subStrand": "Quadratic Expressions and Equations",
+      "learningObjective": "Factorise quadratic expressions and solve quadratic equations by factorisation and by the quadratic formula.",
+      "videos": [
+        {
+          "videoId": "z-aP8HQA-dk",
+          "title": "Quadratic Equations Grade 10",
+          "channel": "Kevinmathscience",
+          "thumbnail": "https://i.ytimg.com/vi/z-aP8HQA-dk/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "videoId": "qeByhTF8WEw",
+          "title": "How To Solve Quadratic Equations By Factoring - Quick & Simple! | Algebra Online Course",
+          "channel": "The Organic Chemistry Tutor",
+          "thumbnail": "https://i.ytimg.com/vi/qeByhTF8WEw/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "videoId": "IlNAJl36-10",
+          "title": "How To Solve Quadratic Equations Using The Quadratic Formula",
+          "channel": "The Organic Chemistry Tutor",
+          "thumbnail": "https://i.ytimg.com/vi/IlNAJl36-10/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "bio-cell-structure",
+      "subject": "Biology",
+      "strand": "Cell Biology and Biodiversity",
+      "subStrand": "Cell Structure and Specialisation",
+      "learningObjective": "Relate the structure of plant and animal cells to their functions and explain how cells become specialised for particular roles.",
+      "videos": [
+        {
+          "videoId": "URUJD5NEXC8",
+          "title": "Biology: Cell Structure I Nucleus Medical Media",
+          "channel": "Nucleus Medical Media",
+          "thumbnail": "https://i.ytimg.com/vi/URUJD5NEXC8/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "videoId": "t3g26p9Mh_k",
+          "title": "How Cells Become Specialized [Featuring Stem Cells]",
+          "channel": "Amoeba Sisters",
+          "thumbnail": "https://i.ytimg.com/vi/t3g26p9Mh_k/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "videoId": "LNLz7mswPkQ",
+          "title": "GCSE Biology - Differentiation and Specialised Cells (2026/27 exams)",
+          "channel": "Cognito",
+          "thumbnail": "https://i.ytimg.com/vi/LNLz7mswPkQ/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "chem-bonding",
+      "subject": "Chemistry",
+      "strand": "Inorganic Chemistry",
+      "subStrand": "Chemical Bonding",
+      "learningObjective": "Describe ionic, covalent and metallic bonding, and relate bond type to the properties of the substances formed.",
+      "videos": [
+        {
+          "videoId": "S_k0kr2eZSQ",
+          "title": "Introduction to Ionic Bonding and Covalent Bonding",
+          "channel": "The Organic Chemistry Tutor",
+          "thumbnail": "https://i.ytimg.com/vi/S_k0kr2eZSQ/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "videoId": "PoQjsnQmxok",
+          "title": "The Chemical Bond: Covalent vs. Ionic and Polar vs. Nonpolar",
+          "channel": "Professor Dave Explains",
+          "thumbnail": "https://i.ytimg.com/vi/PoQjsnQmxok/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "videoId": "5gEWOh630b8",
+          "title": "Chemical Bonding Explained | Ionic, Covalent and Metallic | GCSE Chemistry",
+          "channel": "Science Workshop",
+          "thumbnail": "https://i.ytimg.com/vi/5gEWOh630b8/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "phys-ohms-law",
+      "subject": "Physics",
+      "strand": "Electricity and Magnetism",
+      "subStrand": "Current, Voltage and Ohm's Law",
+      "learningObjective": "Explain the relationship between current, voltage and resistance, and use V = IR to solve circuit problems.",
+      "videos": [
+        {
+          "videoId": "HsLLq6Rm5tU",
+          "title": "Ohms Law Explained - The basics circuit theory",
+          "channel": "The Engineering Mindset",
+          "thumbnail": "https://i.ytimg.com/vi/HsLLq6Rm5tU/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "videoId": "_rSHqvjDksg",
+          "title": "Ohm's Law",
+          "channel": "The Organic Chemistry Tutor",
+          "thumbnail": "https://i.ytimg.com/vi/_rSHqvjDksg/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "videoId": "BbizKa6eywo",
+          "title": "GCSE Physics - Voltage, Current & Resistance | V = IR Equation | IV Graphs (2027/28 exams)",
+          "channel": "Cognito",
+          "thumbnail": "https://i.ytimg.com/vi/BbizKa6eywo/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "hist-constitution",
+      "subject": "History and Citizenship",
+      "strand": "Themes in Kenyan History and Citizenship",
+      "subStrand": "The Constitution of Kenya (2010)",
+      "learningObjective": "Explain the key features of the Constitution of Kenya 2010, including the Bill of Rights and how public resources are managed.",
+      "videos": [
+        {
+          "videoId": "WpBOZla3Dwo",
+          "title": "The Kenyan Constitution 2010",
+          "channel": "Edubridgee",
+          "thumbnail": "https://i.ytimg.com/vi/WpBOZla3Dwo/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "videoId": "8eBEMbM4pvw",
+          "title": "Kenya Constitution Chapter 4 | The Bill of Rights – The Soul of the Constitution",
+          "channel": "Kenya Constitution Explained",
+          "thumbnail": "https://i.ytimg.com/vi/8eBEMbM4pvw/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "videoId": "qJ0G4uLpxXI",
+          "title": "Chapter Four of the Constitution of Kenya 2010 | Civic Education on the Bill of Rights",
+          "channel": "David Ngige",
+          "thumbnail": "https://i.ytimg.com/vi/qJ0G4uLpxXI/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "geo-energy",
+      "subject": "Geography",
+      "strand": "Human and Economic Activities",
+      "subStrand": "Renewable and Non-renewable Energy in Kenya",
+      "learningObjective": "Differentiate renewable from non-renewable energy sources and assess their use and impact in Kenya.",
+      "videos": [
+        {
+          "videoId": "G2lQFo69_hc",
+          "title": "Renewable and Nonrenewable Energy Resources | AP Environmental Science | Khan Academy",
+          "channel": "Khan Academy",
+          "thumbnail": "https://i.ytimg.com/vi/G2lQFo69_hc/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "videoId": "YRZLX5w0QPI",
+          "title": "90% of Kenya's electricity is renewable",
+          "channel": "DW Planet A",
+          "thumbnail": "https://i.ytimg.com/vi/YRZLX5w0QPI/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "videoId": "FzD82pfLWhM",
+          "title": "Kenya Runs on VOLCANOES — Africa's Geothermal Superpower 🌋 | Olkaria",
+          "channel": "InfraRise Africa",
+          "thumbnail": "https://i.ytimg.com/vi/FzD82pfLWhM/hqdefault.jpg",
+          "embeddable": true,
+          "verifiedAt": "2026-12-04"
+        }
+      ]
+    }
+  ]
+}

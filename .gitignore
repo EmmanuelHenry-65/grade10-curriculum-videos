@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Freebuff Desktop project marker (do not commit)
+.freebuff/
+
+# Logs
+*.log
+/tmp/
